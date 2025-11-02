@@ -1,0 +1,8 @@
+name: DiscordUtilities
+version: '1.0'
+main: ru.absolute.discordUtilities.DiscordUtilities
+api-version: '1.21'
+author: Absolute
+commands:
+  ban:
+    description: ban
